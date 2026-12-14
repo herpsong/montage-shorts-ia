@@ -11,7 +11,9 @@ Tu déposes ta vidéo brute, tu dis ce que tu veux, tu récupères une vidéo pr
 2. Ouvre Claude Code dans ce dossier (application Claude, onglet **Code**, puis choisis le dossier).
 3. Écris :
    > Installe le système en suivant INSTALL.md.
-4. Réponds aux questions : Claude installe les outils et règle ton style (couleurs, polices, accroches, appel à l'action).
+4. Claude installe les outils, puis te pose **8 questions** pour régler ton style (activité, logo, couleurs, polices, accroches, appel à l'action, durée, esprit visuel). Réponds-y une par une.
+
+Pour changer ton style plus tard : écris « Refais mon style ».
 
 ## Utilisation
 1. Dépose ta vidéo dans le dossier `a-monter`.

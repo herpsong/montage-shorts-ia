@@ -7,6 +7,7 @@ Explique chaque étape en 1 ou 2 phrases simples avant de la lancer. L'utilisate
 ## 1. Vérifier
 Vérifie la présence de : Homebrew, Python 3.10+, Node.js 18+, FFmpeg, git, uv.
 Donne la liste de ce qui manque et **attends que l'utilisateur dise OK** avant d'installer.
+Si tout est déjà installé (y compris `outils/video-use/.venv` et `outils/studio-remotion/node_modules`), dis-le et passe directement à l'étape 3.
 Si Homebrew manque : donne la commande officielle ; l'utilisateur la lance lui-même dans un autre onglet du Terminal (elle demande son mot de passe).
 
 ## 2. Installer, un outil à la fois (et vérifier chacun)
@@ -20,8 +21,9 @@ Si Homebrew manque : donne la commande officielle ; l'utilisateur la lance lui-m
 
 S'il y a une erreur, corrige-la avant de passer à la suite.
 
-## 3. Régler le style (questionnaire)
-Pose ces questions **une par une**. Si l'utilisateur ne sait pas, propose une valeur simple par défaut.
+## 3. Régler le style (questionnaire obligatoire, ne jamais le sauter)
+Annonce : « Je vais te poser 8 questions pour régler ton style. »
+Pose ces questions **une par une** : une seule question par message, puis attends la réponse. Ne réponds jamais à la place de l'utilisateur. S'il dit qu'il ne sait pas, propose une valeur simple par défaut et attends qu'il la valide.
 1. Ton activité et ta cible ?
 2. Ton nom ou ton logo doit-il apparaître à l'écran ? (logo à déposer dans `references/`)
 3. Tes couleurs : encre (textes), accent (mots-clés), fond clair ? (codes couleur ou description)
