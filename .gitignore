@@ -1,0 +1,27 @@
+# Médias et fichiers de travail : jamais sur GitHub
+a-monter/*
+!a-monter/.gitkeep
+videos/*
+!videos/.gitkeep
+references/*
+!references/.gitkeep
+luts/*
+!luts/.gitkeep
+outils/studio-remotion/out/
+outils/studio-remotion/public/*
+!outils/studio-remotion/public/sfx/
+*.mp4
+*.mov
+*.MOV
+*.m4v
+# Outils installés localement
+node_modules/
+package-lock.json
+.venv/
+__pycache__/
+*.egg-info/
+# Secrets et système
+.env
+.DS_Store
+# Réglages locaux de Claude Code
+.claude/settings.local.json
